@@ -1,0 +1,44 @@
+question,answer
+What is Machine Learning?,Machine Learning is a subset of AI.
+What is Deep Learning?,Deep Learning uses neural networks to learn patterns.
+What is Python?,Python is a popular programming language.
+What is NLP?,NLP stands for Natural Language Processing.
+What is Data Science?,Data Science involves extracting insights from data.
+What is Computer Vision?,Computer Vision enables computers to understand images and videos.
+What is Generative AI?,Generative AI creates new content such as text images and music.
+What is a Neural Network?,A Neural Network is a model inspired by the human brain.
+What is Supervised Learning?,Supervised Learning uses labeled data for training.
+What is Unsupervised Learning?,Unsupervised Learning finds patterns in unlabeled data.
+What is Reinforcement Learning?,Reinforcement Learning learns through rewards and penalties.
+What is TensorFlow?,TensorFlow is an open-source machine learning framework.
+What is PyTorch?,PyTorch is a popular deep learning framework.
+What is a Dataset?,A Dataset is a collection of data used for analysis or training models.
+What is Overfitting?,Overfitting occurs when a model learns training data too well and performs poorly on new data.
+What is AI?,AI stands for Artificial Intelligence.
+What is Underfitting?,Underfitting occurs when a model cannot capture patterns in the data.
+What is Feature Engineering?,Feature Engineering is the process of creating useful input features for models.
+What is a Model?,A Model is a mathematical representation used to make predictions.
+What is Accuracy?,Accuracy measures how often a model makes correct predictions.
+What is Big Data?,Big Data refers to extremely large datasets that require advanced tools for processing.
+What is Cloud Computing?,Cloud Computing provides computing services over the internet.
+What is an Algorithm?,An Algorithm is a step-by-step procedure for solving a problem.
+What is Automation?,Automation is the use of technology to perform tasks with minimal human intervention.
+What is a Chatbot?,A Chatbot is a software application that simulates human conversation.
+What is Artificial General Intelligence?,Artificial General Intelligence refers to AI systems with human-level intelligence.
+What is Prompt Engineering?,Prompt Engineering is the process of designing effective inputs for AI models.
+What is Robotics?,Robotics is the field of designing and building intelligent machines.
+What is the capital of India?,New Delhi is the capital of India.
+Who is known as the Father of the Nation in India?,Mahatma Gandhi is known as the Father of the Nation in India.
+What is the national animal of India?,The Bengal Tiger is the national animal of India.
+What is the national bird of India?,The Peacock is the national bird of India.
+Who invented the telephone?,Alexander Graham Bell invented the telephone.
+Who invented the light bulb?,Thomas Edison is credited with inventing the practical light bulb.
+What is the largest planet in our solar system?,Jupiter is the largest planet in our solar system.
+Which planet is known as the Red Planet?,Mars is known as the Red Planet.
+What is the currency of India?,The Indian Rupee is the currency of India.
+How many continents are there in the world?,There are seven continents in the world.
+Which is the largest ocean in the world?,The Pacific Ocean is the largest ocean in the world.
+Who is the first Prime Minister of India?,Jawaharlal Nehru was the first Prime Minister of India.
+What is the national flower of India?,The Lotus is the national flower of India.
+Who wrote the Indian National Anthem?,Rabindranath Tagore wrote the Indian National Anthem.
+What is the tallest mountain in the world?,Mount Everest is the tallest mountain in the world.
